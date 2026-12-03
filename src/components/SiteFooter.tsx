@@ -11,7 +11,7 @@ const LINK_GROUPS: FooterLinkGroup[] = [
       { label: "Our Services", href: "/#services" },
       { label: "Pricing", href: "/pricing" },
       { label: "Case Studies", href: "/case-studies" },
-      { label: "Blogs", href: "#" },
+      { label: "Blogs", href: "/blog" },
       { label: "Careers", href: "#" },
       { label: "Clinic Gallery", href: "#" },
       { label: "Contact us", href: "/contact" },

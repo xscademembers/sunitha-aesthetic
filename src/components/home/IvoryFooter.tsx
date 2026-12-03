@@ -43,6 +43,7 @@ export function IvoryFooter() {
                 { label: "About the clinic", href: "/about" },
                 { label: "Pricing", href: "/pricing" },
                 { label: "Case studies", href: "/case-studies" },
+                { label: "Blog", href: "/blog" },
                 { label: "Reviews", href: "/reviews" },
                 { label: "Treatments", href: "/#treatments" },
                 { label: "FAQs", href: "/#faqs" },
