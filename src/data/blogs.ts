@@ -33,9 +33,9 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "natural-looking-rhinoplasty-visakhapatnam",
     title: "Natural-Looking Rhinoplasty in Visakhapatnam: What Matters Most",
-    seoTitle: "Natural Rhinoplasty in Visakhapatnam | Week 1 Guide",
+    seoTitle: "Natural Rhinoplasty in Visakhapatnam | Patient Guide",
     excerpt:
-      "Week 1 of our November series: how natural rhinoplasty is planned in Visakhapatnam, who is a good candidate, and what recovery really involves.",
+      "How natural rhinoplasty is planned in Visakhapatnam — who is a good candidate, and what recovery really involves.",
     description:
       "Learn how natural-looking rhinoplasty in Visakhapatnam is planned. Dr. Sunita Ghanta explains candidacy, facial balance, recovery timelines and realistic expectations.",
     category: "Face",
@@ -55,7 +55,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     heroImage: "/images/blog/rhinoplasty-natural-results.jpg",
     heroAlt:
-      "Calm aesthetic clinic still life with soft light, linen and orchid — AI-generated editorial image for rhinoplasty guidance",
+      "AI-generated woman portrait highlighting the nose for rhinoplasty education — not a real patient",
     intro:
       "Rhinoplasty is one of the most searched cosmetic procedures in Visakhapatnam — and one of the easiest to misunderstand. The goal is rarely a dramatic new nose. Most patients want a nose that sits quietly in balance with the rest of the face.",
     sections: [
@@ -113,9 +113,9 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "gynecomastia-treatment-visakhapatnam-guide",
     title: "Gynecomastia Treatment in Visakhapatnam: A Clear First Guide",
-    seoTitle: "Gynecomastia Treatment Visakhapatnam | Week 1 Guide",
+    seoTitle: "Gynecomastia Treatment Visakhapatnam | Patient Guide",
     excerpt:
-      "Second post of November Week 1: what male chest fullness really means, when surgery helps, and how recovery usually unfolds in Vizag.",
+      "What male chest fullness really means, when surgery helps, and how recovery usually unfolds in Vizag.",
     description:
       "Understand gynecomastia treatment in Visakhapatnam. Dr. Sunita Ghanta explains causes, surgical options, candidacy and recovery for male chest contouring.",
     category: "Male chest",
@@ -135,7 +135,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     heroImage: "/images/blog/gynecomastia-treatment-guide.jpg",
     heroAlt:
-      "Calm clinic still life with folded linen shirt and eucalyptus — AI-generated editorial image for gynecomastia guidance",
+      "AI-generated man in compression tank representing gynecomastia treatment — censored, not a real patient",
     intro:
       "Gynecomastia is common, treatable and often misunderstood. Many men in Visakhapatnam live with chest fullness for years before learning it can be glandular tissue, fat, or both — and that clothing tricks rarely solve the root issue.",
     sections: [
@@ -194,9 +194,9 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "liposuction-recovery-guide-visakhapatnam",
     title: "Liposuction Recovery in Visakhapatnam: A Practical November Guide",
-    seoTitle: "Liposuction Recovery Guide Visakhapatnam | Week 2 Tips",
+    seoTitle: "Liposuction Recovery Guide Visakhapatnam | Patient Tips",
     excerpt:
-      "November Week 2 opens with what liposuction recovery really involves in Visakhapatnam — compression, swelling, activity pacing and clearer contours over time.",
+      "What liposuction recovery really involves in Visakhapatnam — compression, swelling, activity pacing and clearer contours over time.",
     description:
       "A practical liposuction recovery guide for Visakhapatnam patients. Learn compression care, swelling timelines, activity limits and when contours typically settle after surgery with Dr. Sunita Ghanta.",
     category: "Body",
@@ -216,9 +216,9 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     heroImage: "/images/blog/liposuction-recovery-guide.jpg",
     heroAlt:
-      "Soft draped fabric and warm morning light suggesting calm body-contouring recovery — AI-generated editorial image",
+      "AI-generated woman in modest sportswear highlighting waist contour for liposuction — censored, not a real patient",
     intro:
-      "Liposuction can refine stubborn areas that resist diet and exercise — but the result you see in clinic photographs depends as much on recovery discipline as on the surgery itself. This Week 2 guide walks through what patients in Visakhapatnam should expect.",
+      "Liposuction can refine stubborn areas that resist diet and exercise — but the result you see in clinic photographs depends as much on recovery discipline as on the surgery itself. This guide walks through what patients in Visakhapatnam should expect.",
     sections: [
       {
         heading: "What liposuction can and cannot do",
@@ -273,9 +273,9 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "mommy-makeover-planning-visakhapatnam",
     title: "Mommy Makeover Planning in Visakhapatnam: Where to Begin",
-    seoTitle: "Mommy Makeover Visakhapatnam | Week 2 Planning Guide",
+    seoTitle: "Mommy Makeover Visakhapatnam | Planning Guide",
     excerpt:
-      "Second Week 2 post: how a mommy makeover is planned after pregnancy — tummy, breast and timing decisions explained for Vizag patients.",
+      "How a mommy makeover is planned after pregnancy — tummy, breast and timing decisions explained for Vizag patients.",
     description:
       "Plan a mommy makeover in Visakhapatnam with clarity. Dr. Sunita Ghanta explains tummy tuck, breast procedures, candidacy, staging and recovery after pregnancy changes.",
     category: "Body",
@@ -295,7 +295,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     heroImage: "/images/blog/mommy-makeover-planning.jpg",
     heroAlt:
-      "Soft blush silk and dried flower still life suggesting calm post-pregnancy recovery planning — AI-generated editorial image",
+      "AI-generated woman in modest robe representing mommy makeover planning — censored, not a real patient",
     intro:
       "A mommy makeover is not one fixed package. It is a personal combination of procedures chosen after pregnancy-related changes to the abdomen, breasts and body contour. The useful starting point is not a menu — it is an honest map of what bothers you most.",
     sections: [
@@ -354,9 +354,9 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "hair-transplant-visakhapatnam-what-to-know",
     title: "Hair Transplant in Visakhapatnam: What to Know Before You Book",
-    seoTitle: "Hair Transplant Visakhapatnam | Week 3 Patient Guide",
+    seoTitle: "Hair Transplant Visakhapatnam | Patient Guide",
     excerpt:
-      "November Week 3 starts with hair transplant basics in Vizag — candidacy, graft planning, downtime and how results grow in over months.",
+      "Hair transplant basics in Vizag — candidacy, graft planning, downtime and how results grow in over months.",
     description:
       "Learn what to expect from hair transplant in Visakhapatnam. Dr. Sunita Ghanta covers candidacy, graft planning, recovery and realistic growth timelines.",
     category: "Hair",
@@ -376,7 +376,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     heroImage: "/images/blog/hair-transplant-vizag.jpg",
     heroAlt:
-      "Soft linen and hairbrush still life suggesting calm hair restoration planning — AI-generated editorial image",
+      "AI-generated man with dense hairline representing hair transplant results — not a real patient",
     intro:
       "Hair transplant decisions are easy to rush and hard to undo. A good plan in Visakhapatnam starts with donor supply, pattern of loss, and an honest conversation about density goals — not a social-media graft count.",
     sections: [
@@ -433,9 +433,9 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "breast-augmentation-visakhapatnam-guide",
     title: "Breast Augmentation in Visakhapatnam: Sizing, Safety and Recovery",
-    seoTitle: "Breast Augmentation Visakhapatnam | Week 3 Guide",
+    seoTitle: "Breast Augmentation Visakhapatnam | Patient Guide",
     excerpt:
-      "Second Week 3 post: how breast augmentation is planned in Vizag — implant choices, proportions, safety talk and recovery basics.",
+      "How breast augmentation is planned in Vizag — implant choices, proportions, safety talk and recovery basics.",
     description:
       "Breast augmentation guide for Visakhapatnam. Dr. Sunita Ghanta explains implant planning, candidacy, safety considerations and recovery after breast enhancement.",
     category: "Breast",
@@ -455,7 +455,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     heroImage: "/images/blog/breast-augmentation-guide.jpg",
     heroAlt:
-      "Soft peony and silk still life in blush and ivory tones — AI-generated editorial image for breast augmentation guidance",
+      "AI-generated woman in modest high-neck top representing breast augmentation planning — censored, not a real patient",
     intro:
       "Breast augmentation works best when size follows your frame, lifestyle and tissue characteristics — not a celebrity screenshot. In Visakhapatnam, a careful consult should feel more like measurement and listening than persuasion.",
     sections: [
@@ -514,9 +514,9 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "morpheus8-skin-rejuvenation-visakhapatnam",
     title: "Morpheus8 in Visakhapatnam: Tightening Skin Without Surgery",
-    seoTitle: "Morpheus8 Visakhapatnam | Week 4 Skin Guide",
+    seoTitle: "Morpheus8 Visakhapatnam | Skin Rejuvenation Guide",
     excerpt:
-      "November Week 4 opens with Morpheus8 — how radiofrequency microneedling helps skin firmness in Vizag, who it suits, and what downtime looks like.",
+      "How Morpheus8 radiofrequency microneedling helps skin firmness in Vizag, who it suits, and what downtime looks like.",
     description:
       "Morpheus8 skin rejuvenation guide for Visakhapatnam. Learn how RF microneedling works, candidacy, session planning and recovery with Dr. Sunita Ghanta.",
     category: "Skin",
@@ -536,7 +536,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     heroImage: "/images/blog/morpheus8-skin-rejuvenation.jpg",
     heroAlt:
-      "Glass dropper and soft cotton pads on stone suggesting non-surgical skin care — AI-generated editorial image",
+      "AI-generated woman receiving non-surgical skin rejuvenation with RF wand for Morpheus8 — not a real patient",
     intro:
       "Not every concern needs an operating theatre. Morpheus8 combines microneedling with radiofrequency energy to stimulate collagen and improve skin texture and firmness — a popular non-surgical option for patients in Visakhapatnam who want visible refresh with limited downtime.",
     sections: [
@@ -593,9 +593,9 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "eyelid-surgery-blepharoplasty-visakhapatnam",
     title: "Eyelid Surgery in Visakhapatnam: Refreshing Tired-Looking Eyes",
-    seoTitle: "Eyelid Surgery Visakhapatnam | Week 4 Blepharoplasty",
+    seoTitle: "Eyelid Surgery Visakhapatnam | Blepharoplasty Guide",
     excerpt:
-      "Closing November Week 4: blepharoplasty basics for Vizag — upper vs lower lids, candidacy, recovery and natural-looking eye refresh.",
+      "Blepharoplasty basics for Vizag — upper vs lower lids, candidacy, recovery and natural-looking eye refresh.",
     description:
       "Eyelid surgery (blepharoplasty) guide for Visakhapatnam. Dr. Sunita Ghanta explains upper and lower lid surgery, candidacy, recovery and natural results.",
     category: "Face",
@@ -615,7 +615,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     heroImage: "/images/blog/eyelid-surgery-guide.jpg",
     heroAlt:
-      "Soft mirror and linen towels in pearl light suggesting calm eyelid surgery planning — AI-generated editorial image",
+      "AI-generated woman close-up focusing on rested eyelids for blepharoplasty education — not a real patient",
     intro:
       "Tired-looking eyes are one of the most common reasons adults seek facial aesthetic advice. Sometimes the issue is skin excess, fat pads, or brow position — and eyelid surgery (blepharoplasty) can refresh the area without changing your expression when planned carefully.",
     sections: [

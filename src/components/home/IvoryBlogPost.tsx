@@ -35,9 +35,9 @@ export function IvoryBlogPost({
               <div className="grid items-stretch gap-5 lg:grid-cols-2 lg:gap-10">
                 <div className="flex flex-col justify-center">
                   <div className="mb-4 flex flex-wrap items-center gap-3">
-                    <span className="home-kicker font-ui">{post.weekLabel}</span>
+                    <span className="home-kicker font-ui">{post.category}</span>
                     <span className="font-ui text-[11px] uppercase tracking-[0.16em] text-black/55">
-                      {post.category} · {post.readTime}
+                      {post.readTime}
                     </span>
                   </div>
                   <h1 className="home-display mb-4 text-[clamp(32px,6.4vw,54px)] font-extralight leading-[1.02] tracking-[-0.03em] text-black">
@@ -169,7 +169,7 @@ export function IvoryBlogPost({
               <div className="home-on-maroon mb-8 text-center sm:mb-10">
                 <div className="home-kicker mx-auto mb-4 font-ui">Keep reading</div>
                 <h2 className="home-display mx-auto mt-0 mb-0 max-w-[640px] text-[clamp(32px,6vw,54px)] font-extralight leading-[1.04] tracking-[-0.025em]">
-                  More from November’s twice-weekly series.
+                  More articles from the clinic.
                 </h2>
               </div>
               <div className="grid gap-5 md:grid-cols-2">
@@ -184,7 +184,7 @@ export function IvoryBlogPost({
                     </div>
                     <div className="px-5 py-5 sm:px-7 sm:py-7">
                       <span className="font-ui text-[10px] uppercase tracking-[0.16em] text-maroon">
-                        {item.weekLabel}
+                        {item.category}
                       </span>
                       <h3 className="home-display mt-3 mb-3 text-[22px] font-light leading-[1.25] text-black sm:text-[26px]">
                         {item.title}

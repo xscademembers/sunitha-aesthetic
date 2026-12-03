@@ -7,7 +7,7 @@ import { absUrl, breadcrumbJsonLd, pageMetadata, SITE_NAME } from "@/lib/seo";
 export const metadata: Metadata = pageMetadata({
   title: "Aesthetic Blog | Plastic Surgery Guides in Visakhapatnam",
   description:
-    "November blog series from Dr. Sunita Ghanta: two SEO guides every week covering rhinoplasty, gynecomastia, liposuction, mommy makeover, hair transplant, breast augmentation, Morpheus8 and eyelid surgery in Visakhapatnam.",
+    "Aesthetic surgery and recovery guides from Dr. Sunita Ghanta in Visakhapatnam — rhinoplasty, gynecomastia, liposuction, mommy makeover, hair transplant, breast augmentation, Morpheus8 and eyelid surgery.",
   path: "/blog",
   image: "/images/blog/eyelid-surgery-guide.jpg",
   keywords: [
