@@ -2160,7 +2160,7 @@
     "submitSettings": {
       "submitSuccessAction": "REDIRECT",
       "redirectOptions": {
-        "redirectUrl": "https://www.drsunitaesthetics.com/thank-you",
+        "redirectUrl": "https://www.drsunitaaesthetics.com/thank-you",
         "target": "SELF"
       }
     },

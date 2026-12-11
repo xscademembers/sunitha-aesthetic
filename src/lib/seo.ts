@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { CONTACT } from "@/types/content";
 import { HOME_FAQS } from "@/data/homeContent";
 
-export const SITE_URL = "https://drsunitaesthetics.com";
+export const SITE_URL = "https://www.drsunitaaesthetics.com";
 export const SITE_NAME = "Dr Sunita Aesthetics";
 export const SITE_TITLE =
   "Plastic Surgeon in Visakhapatnam | Dr. Sunita Ghanta";

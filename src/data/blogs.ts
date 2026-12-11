@@ -669,6 +669,331 @@ export const BLOG_POSTS: BlogPost[] = [
     relatedServiceHref: "/services/eyelid-surgery",
     relatedServiceLabel: "Explore eyelid surgery",
   },
+
+  // ── December Week 1 ──────────────────────────────────────────────
+  {
+    slug: "tummy-tuck-visakhapatnam-guide",
+    title: "Tummy Tuck in Visakhapatnam: Candidacy, Scars and Recovery",
+    seoTitle: "Tummy Tuck in Visakhapatnam | Abdominoplasty Guide",
+    excerpt:
+      "Who benefits from a tummy tuck in Visakhapatnam, how it differs from liposuction, and what recovery really looks like.",
+    description:
+      "Tummy tuck (abdominoplasty) guide for Visakhapatnam. Dr. Sunita Ghanta explains candidacy, muscle repair, scar placement and recovery after pregnancy or weight loss.",
+    category: "Body",
+    weekLabel: "December Week 1",
+    publishedAt: "2026-12-01",
+    updatedAt: "2026-12-01",
+    readTime: "8 min read",
+    author: "Dr. Sunita Ghanta",
+    tags: ["Tummy tuck", "Abdominoplasty", "Body contouring"],
+    keywords: [
+      "tummy tuck Visakhapatnam",
+      "abdominoplasty Vizag",
+      "tummy tuck after pregnancy Visakhapatnam",
+      "loose abdominal skin surgery",
+      "plastic surgeon Visakhapatnam tummy tuck",
+      "Dr Sunita Ghanta",
+    ],
+    heroImage: "/images/blog/tummy-tuck-guide.jpg",
+    heroAlt:
+      "AI-generated woman in a calm clinic setting for tummy tuck education — not a real patient",
+    intro:
+      "A tummy tuck is often requested after pregnancy or major weight loss, when loose skin and a separated abdominal wall no longer respond to diet or exercise. This guide explains who it helps in Visakhapatnam, what the surgery involves, and how recovery is paced.",
+    sections: [
+      {
+        heading: "What a tummy tuck actually corrects",
+        paragraphs: [
+          "Abdominoplasty removes excess lower-abdominal skin and, in many patients, repairs stretched or separated abdominal muscles (diastasis recti). The result is a flatter, firmer abdominal wall — something liposuction alone cannot provide when skin laxity is the main concern.",
+          "At Dr Sunita Aesthetics, consultation separates three questions: how much is loose skin, how much is fat, and how much is muscle separation. The answer decides between a full tummy tuck, a mini tummy tuck, liposuction, or a combination.",
+        ],
+        bullets: [
+          "Loose, overhanging skin below the navel",
+          "Abdominal muscle separation after pregnancy",
+          "Stretch marks on the lower abdomen that sit within removed skin",
+          "A belly that stays rounded despite a healthy weight",
+        ],
+      },
+      {
+        heading: "Who is a good candidate in Visakhapatnam?",
+        paragraphs: [
+          "Good candidates are at a stable weight, are not planning further pregnancies soon, and are in good general health. Non-smokers heal more reliably, so stopping smoking well before and after surgery is strongly advised.",
+          "If future pregnancy is likely, it is usually better to wait — a later pregnancy can stretch the repair. Weight stability matters for the same reason: large changes after surgery affect the result.",
+        ],
+      },
+      {
+        heading: "Scars, recovery and realistic timelines",
+        paragraphs: [
+          "The main incision sits low, across the bikini line, so it can usually be hidden by underwear or swimwear. Scars are planned carefully and mature over months, fading from pink to a softer, flatter line with good scar care.",
+          "Early recovery involves walking slightly bent, wearing a compression garment and avoiding lifting. Most patients return to desk work within two to three weeks, while heavy exercise waits until the repair is cleared at follow-up.",
+        ],
+        bullets: [
+          "Week 1: rest, short walks, garment wear and drain care if used",
+          "Weeks 2–3: return to light routines and desk work for many patients",
+          "Weeks 6–8: gradual return to exercise once cleared",
+          "Months 6–12: scar maturation and final contour",
+        ],
+      },
+      {
+        heading: "Choosing a surgeon for a tummy tuck in Vizag",
+        paragraphs: [
+          "Look for a board-certified plastic surgeon who explains scar position, muscle repair and recovery as clearly as the benefits — and who will tell you if a smaller procedure would suit you better.",
+          "Dr. Sunita Ghanta is a board-certified plastic, cosmetic and reconstructive surgeon in Visakhapatnam with 17+ years of experience planning abdominoplasty around anatomy, life stage and recovery capacity.",
+        ],
+      },
+    ],
+    takeaways: [
+      "A tummy tuck treats loose skin and muscle separation; liposuction treats fat.",
+      "Stable weight and finished family planning give the most durable result.",
+      "The scar sits low and is planned to hide under underwear or swimwear.",
+      "Recovery is staged — desk work in weeks, full exercise after clearance.",
+    ],
+    closing:
+      "If your abdomen has changed after pregnancy or weight loss, a private consultation in Visakhapatnam can clarify whether a full, mini or combined approach fits your goals.",
+    relatedServiceHref: "/services/tummy-tuck",
+    relatedServiceLabel: "Explore tummy tuck",
+  },
+  {
+    slug: "facelift-visakhapatnam-natural-results",
+    title: "Facelift in Visakhapatnam: Natural Rejuvenation Without the Pulled Look",
+    seoTitle: "Facelift in Visakhapatnam | Natural Results Guide",
+    excerpt:
+      "What a modern facelift in Visakhapatnam can achieve, who it suits, and how to avoid an over-tightened result.",
+    description:
+      "Facelift guide for Visakhapatnam. Dr. Sunita Ghanta explains full and mini facelift options, candidacy, scar placement, recovery and natural-looking facial rejuvenation.",
+    category: "Face",
+    weekLabel: "December Week 1",
+    publishedAt: "2026-12-04",
+    updatedAt: "2026-12-04",
+    readTime: "8 min read",
+    author: "Dr. Sunita Ghanta",
+    tags: ["Facelift", "Facial rejuvenation", "Anti-ageing"],
+    keywords: [
+      "facelift Visakhapatnam",
+      "face lift surgery Vizag",
+      "mini facelift Visakhapatnam",
+      "natural facelift",
+      "plastic surgeon Visakhapatnam facelift",
+      "Dr Sunita Ghanta",
+    ],
+    heroImage: "/images/blog/facelift-guide.jpg",
+    heroAlt:
+      "AI-generated woman with surgical planning lines on the face for facelift education — not a real patient",
+    intro:
+      "A good facelift should make you look rested, not different. Patients in Visakhapatnam often worry about a tight or windswept look — modern planning focuses on repositioning deeper tissues so the face looks naturally refreshed.",
+    sections: [
+      {
+        heading: "What a facelift can improve",
+        paragraphs: [
+          "A facelift addresses sagging in the lower face and neck: jowls, deepening folds and loose neck skin. Rather than simply pulling skin, the deeper supporting layer is lifted and the skin is redraped without tension, which helps results look natural and last longer.",
+          "It does not change fine surface wrinkles or skin texture on its own. That is why a facelift is often paired with skin treatments, fat grafting, or eyelid surgery when those areas are part of the concern.",
+        ],
+        bullets: [
+          "Jowls and a softened jawline",
+          "Deep folds between the nose, mouth and chin",
+          "Loose skin and banding in the neck",
+          "Lost definition between the jaw and neck",
+        ],
+      },
+      {
+        heading: "Full facelift, mini facelift or non-surgical options?",
+        paragraphs: [
+          "A full facelift suits moderate to significant sagging of the face and neck. A mini facelift may suit earlier changes with less neck laxity and offers a shorter recovery. For very early ageing, injectables or skin-tightening treatments can be the better first step.",
+          "At Dr Sunita Aesthetics, the recommendation follows your anatomy and priorities — not a one-size template. Sometimes the honest answer is that surgery can wait.",
+        ],
+      },
+      {
+        heading: "Scars and recovery in Visakhapatnam",
+        paragraphs: [
+          "Incisions are placed around the ear and into the hairline, where they are designed to be discreet once healed. Swelling and bruising peak in the first few days and settle steadily over two to three weeks.",
+          "Most patients feel comfortable in public within two to three weeks. Sun protection, head elevation and avoiding strenuous activity in the early phase all support smoother healing.",
+        ],
+        bullets: [
+          "Week 1: rest, head elevation and early wound review",
+          "Weeks 2–3: bruising fades; many return to social routines",
+          "Months 3–6: residual swelling settles and the result refines",
+        ],
+      },
+      {
+        heading: "How to choose a facelift surgeon in Vizag",
+        paragraphs: [
+          "Ask to see how the surgeon plans for natural expression, hairline preservation and scar placement. A good consultation will also cover risks, recovery and whether combining procedures is sensible for you.",
+          "Dr. Sunita Ghanta is a board-certified plastic, cosmetic and reconstructive surgeon in Visakhapatnam with 17+ years of experience, planning facial rejuvenation around balance and a result that still looks like you.",
+        ],
+      },
+    ],
+    takeaways: [
+      "Modern facelifts lift deeper tissue, not just skin, for a natural look.",
+      "Full, mini and non-surgical options suit different stages of ageing.",
+      "Scars are hidden around the ear and hairline.",
+      "Most patients are socially comfortable within two to three weeks.",
+    ],
+    closing:
+      "If jowls or neck laxity bother you more than fine lines, a facelift consultation in Visakhapatnam can show which option fits your face and timing.",
+    relatedServiceHref: "/services/face-lift",
+    relatedServiceLabel: "Explore facelift",
+  },
+
+  // ── December Week 2 ──────────────────────────────────────────────
+  {
+    slug: "ear-surgery-otoplasty-visakhapatnam",
+    title: "Ear Surgery (Otoplasty) in Visakhapatnam: A Clear Patient Guide",
+    seoTitle: "Ear Surgery (Otoplasty) Visakhapatnam | Patient Guide",
+    excerpt:
+      "How otoplasty in Visakhapatnam corrects prominent or misshapen ears, the right age to consider it, and what recovery involves.",
+    description:
+      "Ear surgery (otoplasty) guide for Visakhapatnam. Dr. Sunita Ghanta explains correction of prominent ears and earlobe repair, ideal age, candidacy and recovery.",
+    category: "Face",
+    weekLabel: "December Week 2",
+    publishedAt: "2026-12-08",
+    updatedAt: "2026-12-08",
+    readTime: "7 min read",
+    author: "Dr. Sunita Ghanta",
+    tags: ["Otoplasty", "Ear surgery", "Earlobe repair"],
+    keywords: [
+      "ear surgery Visakhapatnam",
+      "otoplasty Vizag",
+      "prominent ear correction Visakhapatnam",
+      "earlobe repair Vizag",
+      "plastic surgeon Visakhapatnam ear surgery",
+      "Dr Sunita Ghanta",
+    ],
+    heroImage: "/images/blog/ear-surgery-guide.jpg",
+    heroAlt:
+      "AI-generated side profile of a woman showing the ear for otoplasty education — not a real patient",
+    intro:
+      "Prominent or uneven ears can affect confidence from childhood onwards. Otoplasty is a precise procedure that reshapes and repositions the ears so they sit naturally against the head. This guide covers what patients and parents in Visakhapatnam usually ask.",
+    sections: [
+      {
+        heading: "What ear surgery can correct",
+        paragraphs: [
+          "Otoplasty most commonly corrects ears that stick out because of a missing fold or an enlarged bowl of cartilage. The cartilage is reshaped and secured so the ears sit closer to the head while keeping their natural contours.",
+          "Ear surgery also covers torn or stretched earlobes from heavy earrings, which are common in Visakhapatnam and can usually be repaired as a short procedure under local anaesthesia.",
+        ],
+        bullets: [
+          "Prominent ears that project away from the head",
+          "Asymmetry between the two ears",
+          "Torn, split or stretched earlobes",
+          "Folded or misshapen ear rims",
+        ],
+      },
+      {
+        heading: "What is the right age for otoplasty?",
+        paragraphs: [
+          "Ears reach most of their adult size by around five to six years, so children can be treated from this age — often before school teasing becomes a concern. Adults can have otoplasty at any age; adult cartilage is firmer but still reshapes well.",
+          "For children, the decision works best when the child is also bothered and can follow simple aftercare instructions. Parents receive a clear plan for headband use and follow-up visits.",
+        ],
+      },
+      {
+        heading: "Recovery after ear surgery",
+        paragraphs: [
+          "Incisions are hidden behind the ear. A protective dressing is worn for the first few days, followed by a soft headband at night for several weeks to protect the new shape while it settles.",
+          "Most adults return to work within about a week and children to school within one to two weeks. Contact sports wait until the ears are fully healed and cleared at review.",
+        ],
+        bullets: [
+          "Days 1–5: protective dressing and rest",
+          "Weeks 1–2: return to school or work for most patients",
+          "Weeks 4–6: night-time headband to protect the result",
+        ],
+      },
+      {
+        heading: "Choosing a surgeon for ear surgery in Vizag",
+        paragraphs: [
+          "Natural results depend on preserving the ear's soft curves rather than pinning it flat. Ask how the surgeon plans for symmetry and what the aftercare involves for your age group.",
+          "Dr. Sunita Ghanta is a board-certified plastic, cosmetic and reconstructive surgeon in Visakhapatnam with 17+ years of experience treating both children and adults with careful, proportion-led ear surgery.",
+        ],
+      },
+    ],
+    takeaways: [
+      "Otoplasty reshapes ear cartilage so ears sit naturally close to the head.",
+      "Children can be treated from about five to six years; adults at any age.",
+      "Scars are hidden behind the ear.",
+      "Torn earlobes are a quick, common repair under local anaesthesia.",
+    ],
+    closing:
+      "Whether it is prominent ears or a torn earlobe, a consultation in Visakhapatnam will explain the simplest safe option for your age and goals.",
+    relatedServiceHref: "/services/ear-surgery",
+    relatedServiceLabel: "Explore ear surgery",
+  },
+  {
+    slug: "laser-hair-reduction-visakhapatnam-guide",
+    title: "Laser Hair Reduction in Visakhapatnam: Sessions, Skin Types and Results",
+    seoTitle: "Laser Hair Reduction Visakhapatnam | Patient Guide",
+    excerpt:
+      "How laser hair reduction works for Indian skin in Visakhapatnam, how many sessions you need, and what results to expect.",
+    description:
+      "Laser hair reduction guide for Visakhapatnam. Learn how the laser works on Indian skin types, session planning, safety, aftercare and realistic results with Dr. Sunita Ghanta.",
+    category: "Skin",
+    weekLabel: "December Week 2",
+    publishedAt: "2026-12-11",
+    updatedAt: "2026-12-11",
+    readTime: "7 min read",
+    author: "Dr. Sunita Ghanta",
+    tags: ["Laser hair reduction", "Laser", "Skin"],
+    keywords: [
+      "laser hair reduction Visakhapatnam",
+      "laser hair removal Vizag",
+      "laser hair removal for Indian skin",
+      "permanent hair reduction Visakhapatnam",
+      "laser clinic Visakhapatnam",
+      "Dr Sunita Ghanta",
+    ],
+    heroImage: "/images/blog/laser-hair-reduction-guide.jpg",
+    heroAlt:
+      "AI-generated woman receiving a laser treatment in a clinic for laser hair reduction education — not a real patient",
+    intro:
+      "Laser hair reduction is one of the most requested non-surgical treatments in Visakhapatnam. Done with the right device and settings for Indian skin, it can reduce unwanted hair significantly and make daily grooming far easier.",
+    sections: [
+      {
+        heading: "How laser hair reduction works",
+        paragraphs: [
+          "The laser targets pigment in the hair follicle, heating it enough to weaken future growth while sparing the surrounding skin. Because only actively growing hairs respond, treatment is spread over a course of sessions to catch each growth cycle.",
+          "It is best described as long-term hair reduction rather than guaranteed permanent removal. Most patients see a large, lasting reduction, with occasional maintenance sessions for hormonally driven areas.",
+        ],
+      },
+      {
+        heading: "Is it safe for Indian skin types?",
+        paragraphs: [
+          "Yes, when the device and settings are matched to your skin. Darker skin has more pigment, so the laser type, energy and cooling must be chosen carefully to avoid burns or pigment changes. A patch test is a sensible first step.",
+          "At Dr Sunita Aesthetics, treatment plans account for skin tone, hair colour and thickness, and any hormonal factors such as PCOS that can drive regrowth.",
+        ],
+        bullets: [
+          "Works best on dark hair; very light or grey hair responds poorly",
+          "Skin-type-appropriate settings reduce the risk of pigmentation",
+          "Hormonal conditions may need medical evaluation alongside laser",
+        ],
+      },
+      {
+        heading: "How many sessions and what aftercare?",
+        paragraphs: [
+          "Most areas need six to eight sessions spaced four to six weeks apart for face and body, depending on the area and hair type. Each session is quick, and most people return to their routine immediately.",
+          "Avoid waxing or threading between sessions (shaving is fine), protect treated skin from the sun, and skip hot showers, saunas or intense workouts for a day or two after each session.",
+        ],
+        bullets: [
+          "Shave the area the day before your session",
+          "No waxing, threading or plucking during the course",
+          "Daily sunscreen on treated areas",
+          "Mild redness usually settles within hours",
+        ],
+      },
+      {
+        heading: "Choosing a laser clinic in Vizag",
+        paragraphs: [
+          "Ask which laser is used, who performs the treatment, and how settings are adjusted for your skin. Medical supervision matters, particularly for darker skin tones and hormonally influenced hair growth.",
+          "Dr. Sunita Ghanta oversees laser treatments in Visakhapatnam with a medical approach to assessment, safety and realistic session planning.",
+        ],
+      },
+    ],
+    takeaways: [
+      "Laser hair reduction gives long-term reduction across a course of sessions.",
+      "Indian skin can be treated safely with the right device and settings.",
+      "Expect around six to eight sessions spaced weeks apart.",
+      "Avoid waxing and sun exposure during the treatment course.",
+    ],
+    closing:
+      "If shaving, waxing or threading takes up too much of your week, a laser consultation in Visakhapatnam can map the areas, sessions and settings that suit your skin.",
+    relatedServiceHref: "/services/laser-hair-reduction",
+    relatedServiceLabel: "Explore laser hair reduction",
+  },
 ];
 
 export function getBlogPost(slug: string) {
