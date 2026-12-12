@@ -12,7 +12,7 @@ import {
 } from "@/data/serviceCatalog";
 import "@/components/home/home.css";
 
-export const AI_DIAGNOSIS_URL = "https://ai.drsunitaaesthetics.com/";
+export const AI_DIAGNOSIS_URL = "https://ai.drsunitaesthetics.com/";
 
 const SURGICAL = SERVICE_CATEGORIES.filter((c) => c.kind === "surgical");
 const NONSURGICAL = SERVICE_CATEGORIES.filter((c) => c.kind === "nonsurgical");
