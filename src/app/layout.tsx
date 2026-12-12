@@ -111,6 +111,9 @@ export const metadata: Metadata = {
       "max-video-preview": -1,
     },
   },
+  verification: {
+    google: "-TNE3zLSJXpw8VhVQMTIkg0eMypHgtkP1ccAFaCdvEs",
+  },
   other: {
     "geo.region": "IN-AP",
     "geo.placename": "Visakhapatnam",
