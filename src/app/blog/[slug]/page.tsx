@@ -81,6 +81,9 @@ export default async function BlogPostPage({ params }: Props) {
     about: {
       "@type": "MedicalProcedure",
       name: post.tags[0],
+      ...(post.relatedServiceHref
+        ? { url: absUrl(post.relatedServiceHref) }
+        : {}),
     },
   };
 

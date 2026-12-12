@@ -355,15 +355,185 @@ const OVERRIDES: Record<string, Omit<Partial<ServiceSeed>, "slug" | "title" | "c
   },
   liposuction: {
     video: "https://video.wixstatic.com/video/2139b1_59e0f0efcf504580b64214b96f05eae1/1080p/mp4/file.mp4",
+    metaDescription:
+      "Liposuction in Visakhapatnam by Dr. Sunita Ghanta — refine stubborn fat on the abdomen, flanks, thighs and more for smoother body contours. Board-certified plastic surgeon, 17+ years of experience.",
+    heroDescription:
+      "Liposuction removes diet-resistant fat deposits to refine body contours. Dr. Sunita Ghanta plans treatment around proportion, skin quality and realistic expectations — with clear recovery guidance and compression protocols.",
+    facts: [
+      { label: "Procedure Time", value: "1–3 Hrs" },
+      { label: "Anaesthesia", value: "LA + Sedation / GA" },
+      { label: "Recovery", value: "1–2 Weeks" },
+      { label: "Final Results", value: "3–6 Months" },
+    ],
+    faqs: [
+      {
+        question: "Am I a good candidate for liposuction?",
+        answer:
+          "Good candidates are near a stable, healthy weight with stubborn fat pockets that resist diet and exercise, and with enough skin elasticity to re-drape after fat removal. Liposuction is not a weight-loss method. Dr. Sunita confirms candidacy after examining the areas you want treated.",
+      },
+      {
+        question: "Which areas can be treated?",
+        answer:
+          "Common areas include the abdomen, flanks, thighs, arms, back and under the chin. Several areas can sometimes be treated in one session when it is safe. Your plan is mapped during consultation based on proportions and recovery capacity.",
+      },
+      {
+        question: "How long is the recovery after liposuction?",
+        answer:
+          "Most patients return to desk work within several days to two weeks, depending on how many areas were treated. A compression garment is usually worn for several weeks. Exercise resumes gradually once swelling allows and you are cleared at follow-up.",
+      },
+      {
+        question: "When will I see final results?",
+        answer:
+          "Early contour change is visible once swelling begins to settle, often within a few weeks. Final refinement typically appears over three to six months as residual swelling fades and tissues soften.",
+      },
+      {
+        question: "Is liposuction the same as a tummy tuck?",
+        answer:
+          "No. Liposuction removes fat; a tummy tuck removes loose skin and can repair separated abdominal muscles. If skin laxity is the main issue, liposuction alone will not tighten the abdomen. Many patients need one, the other, or a combination — decided in consultation.",
+      },
+      {
+        question: "Will the fat come back?",
+        answer:
+          "Fat cells removed from treated areas do not return. Remaining fat cells can still enlarge with significant weight gain, so stable lifestyle habits help protect the result. This is discussed honestly before surgery.",
+      },
+    ],
   },
   "tummy-tuck": {
     video: "https://video.wixstatic.com/video/2139b1_d37b3212afb64bd684eb946a5910a201/1080p/mp4/file.mp4",
+    metaDescription:
+      "Tummy tuck (abdominoplasty) in Visakhapatnam by Dr. Sunita Ghanta — remove loose abdominal skin and repair muscle separation after pregnancy or weight loss. Board-certified plastic surgeon, 17+ years of experience.",
+    heroDescription:
+      "A tummy tuck removes excess lower-abdominal skin and, when needed, repairs stretched or separated muscles for a flatter, firmer abdominal wall. Dr. Sunita Ghanta plans full or mini approaches around your anatomy, life stage and recovery capacity.",
+    facts: [
+      { label: "Procedure Time", value: "2–4 Hrs" },
+      { label: "Anaesthesia", value: "General" },
+      { label: "Recovery", value: "2–3 Weeks" },
+      { label: "Final Results", value: "6–12 Months" },
+    ],
+    faqs: [
+      {
+        question: "Who is a good candidate for a tummy tuck?",
+        answer:
+          "Good candidates have loose abdominal skin or muscle separation after pregnancy or weight loss, are at a stable weight, and are not planning pregnancy soon. Non-smokers heal more reliably. Dr. Sunita assesses skin, fat and muscle separately to recommend a full, mini or combined plan.",
+      },
+      {
+        question: "How is a tummy tuck different from liposuction?",
+        answer:
+          "Liposuction removes fat only. A tummy tuck removes excess skin and can tighten separated abdominal muscles. If the abdomen hangs or stays rounded because of laxity or diastasis, a tummy tuck (with or without liposuction) usually gives the better result.",
+      },
+      {
+        question: "Where is the scar placed?",
+        answer:
+          "The main incision is planned low across the bikini line so it can usually be hidden by underwear or swimwear. Scar care continues for months as the line matures from pink to a softer, flatter appearance. Exact length depends on how much skin must be removed.",
+      },
+      {
+        question: "How long is tummy tuck recovery?",
+        answer:
+          "Early recovery involves a compression garment, short walks and avoiding heavy lifting. Many patients return to desk work in two to three weeks. Full exercise usually waits until about six to eight weeks, once the muscle repair is cleared at follow-up.",
+      },
+      {
+        question: "Can a tummy tuck be combined with other procedures?",
+        answer:
+          "Yes — often with liposuction of the flanks or as part of a mommy makeover with breast procedures, when health and recovery capacity allow. Combinations are planned for safety, not convenience alone.",
+      },
+      {
+        question: "Should I wait if I may have another pregnancy?",
+        answer:
+          "If further pregnancy is likely soon, it is usually better to wait. Pregnancy can re-stretch skin and muscle repair. Weight stability before surgery also helps the result last.",
+      },
+    ],
   },
   "mommy-makeover": {
     video: "https://video.wixstatic.com/video/2139b1_ae4a94e496b440dc97911268b8532051/1080p/mp4/file.mp4",
   },
   "nose-surgery": {
     video: "https://video.wixstatic.com/video/2139b1_5b016c1c304f485ea624cfb27a032241/1080p/mp4/file.mp4",
+    metaDescription:
+      "Rhinoplasty (nose surgery) in Visakhapatnam by Dr. Sunita Ghanta — refine bridge, tip and nostrils for a natural, balanced profile while protecting breathing. Board-certified plastic surgeon, 17+ years of experience.",
+    heroDescription:
+      "Rhinoplasty refines the bridge, tip or nostrils so the nose sits quietly in balance with the rest of the face. Dr. Sunita Ghanta plans natural-looking nose surgery around facial proportion, airway function and realistic healing timelines.",
+    facts: [
+      { label: "Procedure Time", value: "2–3 Hrs" },
+      { label: "Anaesthesia", value: "General" },
+      { label: "Recovery", value: "1–2 Weeks" },
+      { label: "Final Results", value: "6–12 Months" },
+    ],
+    faqs: [
+      {
+        question: "Am I a good candidate for rhinoplasty?",
+        answer:
+          "Good candidates are adults with a clear concern — a hump, bulbous tip, asymmetry or breathing difficulty — and realistic expectations about healing. Skin thickness, nasal structure and facial proportions all influence what is achievable. Dr. Sunita confirms candidacy after examination and discussion of your goals.",
+      },
+      {
+        question: "Will rhinoplasty look natural?",
+        answer:
+          "Natural results come from proportion, not fashion. Planning focuses on refining the bridge, tip or base while keeping harmony with the chin, cheeks and forehead — so the nose still looks like you, only calmer and more balanced.",
+      },
+      {
+        question: "How long is recovery after nose surgery?",
+        answer:
+          "Most patients return to desk work within one to two weeks. Bruising and early swelling settle in the first few weeks, while tip definition continues to refine for many months. Sun protection, sleep position and activity limits are part of aftercare.",
+      },
+      {
+        question: "Can rhinoplasty improve breathing?",
+        answer:
+          "Yes, when airway issues are part of the plan. Functional assessment is included so aesthetics and breathing are considered together, not as afterthoughts.",
+      },
+      {
+        question: "Is revision rhinoplasty different?",
+        answer:
+          "Revision work is more complex because of scar tissue and altered anatomy. It needs careful assessment and a tailored plan. If you have had prior nose surgery, bring previous records and photos to your consultation.",
+      },
+      {
+        question: "When will I see the final nose shape?",
+        answer:
+          "Early shape is visible once the splint is removed and swelling drops, but the tip especially can keep softening for six to twelve months. Follow-up visits track progress honestly along the way.",
+      },
+    ],
+  },
+  "chin-reduction": {
+    metaDescription:
+      "Chin reduction in Visakhapatnam by Dr. Sunita Ghanta — refine an overly prominent chin for a softer, more balanced facial profile. Board-certified plastic surgeon, 17+ years of experience.",
+    heroDescription:
+      "Chin reduction reshapes excess chin bone so the lower face sits in better proportion with the lips, nose and midface. Dr. Sunita Ghanta plans a softer profile with careful assessment of bite, projection and recovery — aiming for harmony, not a different identity.",
+    facts: [
+      { label: "Procedure Time", value: "1–2 Hrs" },
+      { label: "Anaesthesia", value: "General" },
+      { label: "Recovery", value: "1–2 Weeks" },
+      { label: "Final Results", value: "3–6 Months" },
+    ],
+    faqs: [
+      {
+        question: "What is chin reduction surgery?",
+        answer:
+          "Chin reduction (reduction genioplasty) reshapes excess bone at the chin to reduce projection, height or width. The goal is a softer, more balanced profile that still matches your other features.",
+      },
+      {
+        question: "Am I a better candidate for reduction or augmentation?",
+        answer:
+          "Reduction suits a chin that is already too strong or long. Augmentation or fillers suit a chin that lacks projection. Double-chin fat is a different problem and may need liposuction or neck contouring instead. Dr. Sunita separates these during consultation.",
+      },
+      {
+        question: "Will there be a visible scar?",
+        answer:
+          "In most plans the incision is placed inside the mouth, so there is no external scar on the chin. Oral hygiene and a soft diet support early healing. Exact approach is confirmed after assessing your anatomy.",
+      },
+      {
+        question: "How long is recovery after chin reduction?",
+        answer:
+          "Swelling and tightness are common for one to two weeks. Many patients return to desk work in that window. Strenuous exercise and anything that could bump the chin wait until clearance at follow-up. Final contour settles over several months.",
+      },
+      {
+        question: "Does bite or jaw alignment matter?",
+        answer:
+          "Yes. If teeth position or jaw relationships contribute to the concern, that is reviewed before cosmetic bone work. Sometimes orthodontic or other input is needed for a safe, lasting plan.",
+      },
+      {
+        question: "Can chin reduction be combined with other facial procedures?",
+        answer:
+          "Often yes — for example with rhinoplasty when profile balance involves both nose and chin. Combinations are planned only when safe for anaesthesia time and recovery.",
+      },
+    ],
   },
   "eyelid-surgery": {
     video: "https://video.wixstatic.com/video/2139b1_7f0c28b76d2742e289cc635a2099c1bf/1080p/mp4/file.mp4",

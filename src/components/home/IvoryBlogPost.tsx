@@ -82,9 +82,19 @@ export function IvoryBlogPost({
           <div className="home-wrap">
             <div className="mx-auto max-w-[860px]">
               <div className="home-kicker mb-4 font-ui">Start here</div>
-              <p className="home-display mb-10 text-[clamp(22px,3.6vw,34px)] font-light leading-[1.4] text-pretty text-black sm:mb-14">
+              <p className="home-display mb-6 text-[clamp(22px,3.6vw,34px)] font-light leading-[1.4] text-pretty text-black sm:mb-8">
                 {post.intro}
               </p>
+              {post.relatedServiceHref && post.relatedServiceLabel && (
+                <p className="mb-10 sm:mb-14">
+                  <Link
+                    href={post.relatedServiceHref}
+                    className="home-text-link inline-flex font-ui text-[12px] uppercase tracking-[0.14em] text-maroon"
+                  >
+                    {post.relatedServiceLabel} →
+                  </Link>
+                </p>
+              )}
 
               <div className="flex flex-col gap-6 sm:gap-8">
                 {post.sections.map((section, index) => (

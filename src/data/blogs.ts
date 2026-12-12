@@ -994,6 +994,86 @@ export const BLOG_POSTS: BlogPost[] = [
     relatedServiceHref: "/services/laser-hair-reduction",
     relatedServiceLabel: "Explore laser hair reduction",
   },
+  {
+    slug: "chin-reduction-visakhapatnam-guide",
+    title: "Chin Reduction in Visakhapatnam: Softening a Strong Profile",
+    seoTitle: "Chin Reduction in Visakhapatnam | Patient Guide",
+    excerpt:
+      "When chin reduction helps in Visakhapatnam, how bone reshaping differs from fillers, and what recovery usually involves.",
+    description:
+      "Chin reduction (genioplasty) guide for Visakhapatnam. Dr. Sunita Ghanta explains candidacy, how an overly prominent chin is refined, recovery and natural facial balance.",
+    category: "Face",
+    weekLabel: "December Week 2",
+    publishedAt: "2026-12-12",
+    updatedAt: "2026-12-12",
+    readTime: "7 min read",
+    author: "Dr. Sunita Ghanta",
+    tags: ["Chin reduction", "Genioplasty", "Facial balance"],
+    keywords: [
+      "chin reduction Visakhapatnam",
+      "chin reduction surgery Vizag",
+      "genioplasty Visakhapatnam",
+      "prominent chin surgery",
+      "plastic surgeon Visakhapatnam chin",
+      "Dr Sunita Ghanta",
+    ],
+    heroImage: "/images/blog/chin-reduction-guide.jpg",
+    heroAlt:
+      "Illustrative facial profile for chin reduction education — not a real patient result",
+    intro:
+      "A strong chin can look powerful in some faces and oversized in others. Chin reduction in Visakhapatnam is for patients who want a softer side profile without changing who they are — just the balance between chin, lips and nose.",
+    sections: [
+      {
+        heading: "What chin reduction actually changes",
+        paragraphs: [
+          "Chin reduction (reduction genioplasty) reshapes excess bone at the chin tip or height so the lower face sits in better proportion with the midface and nose. The goal is harmony in photographs and profile — not a completely different face.",
+          "At Dr Sunita Aesthetics, planning starts with how the chin relates to the lips, teeth and neck. Sometimes the issue is projection; sometimes it is vertical length or width. The surgical plan follows that diagnosis.",
+        ],
+        bullets: [
+          "An overly projected or long chin on profile photos",
+          "A lower face that feels heavy relative to the midface",
+          "Difficulty balancing the chin with rhinoplasty or jawline goals",
+          "Desire for a softer, more feminine or refined contour",
+        ],
+      },
+      {
+        heading: "Who is a good candidate in Visakhapatnam?",
+        paragraphs: [
+          "Good candidates are adults with a clearly prominent chin, realistic expectations, and good general health. Bite and jaw relationships matter — if the teeth or jaw joints are part of the concern, that is assessed before any cosmetic bone work.",
+          "Fillers and implants add volume; they do not reduce bone. If the chin is already too strong, reduction or contouring is the honest option. A consult separates chin reduction from double-chin fat removal or neck tightening when those are the real issue.",
+        ],
+      },
+      {
+        heading: "Recovery and what to expect",
+        paragraphs: [
+          "Incisions are usually placed inside the mouth, so there is no external chin scar in most plans. Swelling and tightness are expected for the first one to two weeks; soft foods and careful oral hygiene support comfort early on.",
+          "Most patients return to desk work within about one to two weeks. Strenuous exercise and contact that could bump the chin wait until clearance at follow-up. Final contour refinement continues as swelling settles over several months.",
+        ],
+        bullets: [
+          "Week 1: rest, soft diet and swelling control",
+          "Weeks 1–2: many patients resume light routines and desk work",
+          "Months 3–6: residual swelling fades and the profile softens",
+        ],
+      },
+      {
+        heading: "Choosing a surgeon for chin reduction in Vizag",
+        paragraphs: [
+          "Ask how the surgeon measures facial proportions, whether orthodontic or jaw factors need review, and how scars and nerve sensation are managed. You should leave understanding limits as clearly as benefits.",
+          "Dr. Sunita Ghanta is a board-certified plastic, cosmetic and reconstructive surgeon in Visakhapatnam with 17+ years of experience planning facial contour procedures around balance, safety and a result that still looks like you.",
+        ],
+      },
+    ],
+    takeaways: [
+      "Chin reduction reshapes excess bone for a softer, more balanced profile.",
+      "It is different from fillers, implants or double-chin liposuction.",
+      "Incisions are often inside the mouth, avoiding an external chin scar.",
+      "A Visakhapatnam consult should review bite, proportions and recovery honestly.",
+    ],
+    closing:
+      "If your chin feels too strong in photos or side profile, a private consultation in Visakhapatnam can clarify whether reduction, a smaller contour change, or another facial plan is the better next step.",
+    relatedServiceHref: "/services/chin-reduction",
+    relatedServiceLabel: "Explore chin reduction",
+  },
 ];
 
 export function getBlogPost(slug: string) {
