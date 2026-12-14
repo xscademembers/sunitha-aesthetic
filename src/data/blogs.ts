@@ -4,6 +4,11 @@ export interface BlogSection {
   bullets?: string[];
 }
 
+export interface BlogFaq {
+  question: string;
+  answer: string;
+}
+
 export interface BlogPost {
   slug: string;
   title: string;
@@ -24,6 +29,7 @@ export interface BlogPost {
   sections: BlogSection[];
   takeaways: string[];
   closing: string;
+  faqs?: BlogFaq[];
   relatedServiceHref?: string;
   relatedServiceLabel?: string;
 }
@@ -1001,12 +1007,12 @@ export const BLOG_POSTS: BlogPost[] = [
     excerpt:
       "When chin reduction helps in Visakhapatnam, how bone reshaping differs from fillers, and what recovery usually involves.",
     description:
-      "Chin reduction (genioplasty) guide for Visakhapatnam. Dr. Sunita Ghanta explains candidacy, how an overly prominent chin is refined, recovery and natural facial balance.",
+      "Chin reduction (genioplasty) guide for Visakhapatnam. Dr. Sunita Ghanta explains candidacy, how an overly prominent chin is refined, recovery, risks and natural facial balance.",
     category: "Face",
     weekLabel: "December Week 2",
     publishedAt: "2026-12-12",
-    updatedAt: "2026-12-12",
-    readTime: "7 min read",
+    updatedAt: "2026-12-14",
+    readTime: "10 min read",
     author: "Dr. Sunita Ghanta",
     tags: ["Chin reduction", "Genioplasty", "Facial balance"],
     keywords: [
@@ -1021,13 +1027,14 @@ export const BLOG_POSTS: BlogPost[] = [
     heroAlt:
       "Illustrative facial profile for chin reduction education — not a real patient result",
     intro:
-      "A strong chin can look powerful in some faces and oversized in others. Chin reduction in Visakhapatnam is for patients who want a softer side profile without changing who they are — just the balance between chin, lips and nose.",
+      "A strong chin can look powerful in some faces and oversized in others. Chin reduction in Visakhapatnam is for patients who want a softer side profile without changing who they are — just the balance between chin, lips and nose. This guide walks through what the surgery actually changes, who it suits, how recovery unfolds, and the questions worth asking before you book.",
     sections: [
       {
         heading: "What chin reduction actually changes",
         paragraphs: [
-          "Chin reduction (reduction genioplasty) reshapes excess bone at the chin tip or height so the lower face sits in better proportion with the midface and nose. The goal is harmony in photographs and profile — not a completely different face.",
-          "At Dr Sunita Aesthetics, planning starts with how the chin relates to the lips, teeth and neck. Sometimes the issue is projection; sometimes it is vertical length or width. The surgical plan follows that diagnosis.",
+          "Chin reduction (reduction genioplasty) reshapes excess bone at the chin tip, height or width so the lower face sits in better proportion with the midface and nose. The goal is harmony in photographs and profile — not a completely different face or a “done” look that draws attention for the wrong reasons.",
+          "At Dr Sunita Aesthetics, planning starts with how the chin relates to the lips, teeth and neck. Sometimes the issue is forward projection; sometimes it is vertical length that makes the lower third of the face feel long; sometimes width or asymmetry is the main complaint. The surgical plan follows that diagnosis rather than a one-size template.",
+          "Unlike fillers or implants, which add volume, reduction surgery removes or repositions bone so the chin sits closer to ideal facial thirds. When the bone itself is oversized, adding product on top cannot create a softer profile — it can only disguise or worsen imbalance.",
         ],
         bullets: [
           "An overly projected or long chin on profile photos",
@@ -1039,26 +1046,44 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "Who is a good candidate in Visakhapatnam?",
         paragraphs: [
-          "Good candidates are adults with a clearly prominent chin, realistic expectations, and good general health. Bite and jaw relationships matter — if the teeth or jaw joints are part of the concern, that is assessed before any cosmetic bone work.",
-          "Fillers and implants add volume; they do not reduce bone. If the chin is already too strong, reduction or contouring is the honest option. A consult separates chin reduction from double-chin fat removal or neck tightening when those are the real issue.",
+          "Good candidates are adults with a clearly prominent chin, realistic expectations, and good general health. Bite and jaw relationships matter — if the teeth or jaw joints are part of the concern, that is assessed before any cosmetic bone work. A chin that looks strong only because of camera angle or temporary swelling is not the same as true skeletal excess.",
+          "Fillers and implants add volume; they do not reduce bone. If the chin is already too strong, reduction or contouring is the honest option. A consult also separates chin reduction from double-chin fat removal, neck liposuction or skin tightening when those are the real issue — treating the wrong layer leaves patients disappointed.",
+          "Non-smokers generally heal more predictably. Patients with active dental infection, poorly controlled medical conditions, or expectations of a celebrity clone face are usually advised to pause. The best outcomes come when you can point to a specific concern — “my chin sticks out on side photos” — rather than a vague wish to look different.",
+        ],
+      },
+      {
+        heading: "How the procedure is planned and performed",
+        paragraphs: [
+          "Consultation typically includes facial examination, discussion of goals, and review of photographs from front and side. Imaging or dental assessment may be recommended if bite or jaw position could affect the plan. You should leave understanding what will change, what will stay the same, and roughly how much soft-tissue swelling to expect in the early weeks.",
+          "Surgery is usually performed under general anaesthesia. Incisions are commonly placed inside the mouth along the lower gum line, which avoids an external chin scar in most plans. Excess bone is carefully reduced or the chin segment is reshaped and secured as needed. Soft tissues are then redraped so the new bony contour reads naturally through the skin.",
+          "Operating time is often in the range of one to two hours for straightforward reduction, though combined facial work extends that. You will receive written aftercare for diet, oral hygiene, swelling control and follow-up visits before you go home.",
+        ],
+        bullets: [
+          "Inside-the-mouth incision in most reduction plans",
+          "Bone reshaping tailored to projection, height or width",
+          "Careful protection of nearby nerves and soft tissue",
+          "Written recovery plan before discharge",
         ],
       },
       {
         heading: "Recovery and what to expect",
         paragraphs: [
-          "Incisions are usually placed inside the mouth, so there is no external chin scar in most plans. Swelling and tightness are expected for the first one to two weeks; soft foods and careful oral hygiene support comfort early on.",
-          "Most patients return to desk work within about one to two weeks. Strenuous exercise and contact that could bump the chin wait until clearance at follow-up. Final contour refinement continues as swelling settles over several months.",
+          "Swelling and tightness are expected for the first one to two weeks. Soft foods, cold compresses as advised, and careful oral hygiene support comfort early on. Speech may feel slightly awkward until swelling eases. Bruising, if present, usually fades within a similar window.",
+          "Most patients return to desk work within about one to two weeks. Strenuous exercise, contact sports and anything that could bump the chin wait until clearance at follow-up. Final contour refinement continues as residual swelling settles over several months — early mirror checks often overstate or understate the eventual profile.",
+          "Numbness or altered sensation around the lower lip or chin can occur and often improves gradually. Persistent changes are uncommon but should be discussed at review. Scar care inside the mouth is usually simple: salt rinses or prescribed mouthwash and avoiding trauma to the incision line.",
         ],
         bullets: [
           "Week 1: rest, soft diet and swelling control",
           "Weeks 1–2: many patients resume light routines and desk work",
+          "Weeks 3–6: gradual return to exercise once cleared",
           "Months 3–6: residual swelling fades and the profile softens",
         ],
       },
       {
         heading: "Choosing a surgeon for chin reduction in Vizag",
         paragraphs: [
-          "Ask how the surgeon measures facial proportions, whether orthodontic or jaw factors need review, and how scars and nerve sensation are managed. You should leave understanding limits as clearly as benefits.",
+          "Ask how the surgeon measures facial proportions, whether orthodontic or jaw factors need review, and how scars and nerve sensation are managed. You should leave understanding limits as clearly as benefits — including when reduction is not the right answer and a different procedure (or no surgery) would serve you better.",
+          "Look for board certification in plastic surgery, experience with facial bone and soft-tissue balance, and a consult style that feels unhurried. Before-and-after galleries help only when they show faces similar to yours and results that still look natural in everyday lighting.",
           "Dr. Sunita Ghanta is a board-certified plastic, cosmetic and reconstructive surgeon in Visakhapatnam with 17+ years of experience planning facial contour procedures around balance, safety and a result that still looks like you.",
         ],
       },
@@ -1067,12 +1092,206 @@ export const BLOG_POSTS: BlogPost[] = [
       "Chin reduction reshapes excess bone for a softer, more balanced profile.",
       "It is different from fillers, implants or double-chin liposuction.",
       "Incisions are often inside the mouth, avoiding an external chin scar.",
+      "Recovery is paced — desk work in one to two weeks, final contour over months.",
       "A Visakhapatnam consult should review bite, proportions and recovery honestly.",
     ],
     closing:
       "If your chin feels too strong in photos or side profile, a private consultation in Visakhapatnam can clarify whether reduction, a smaller contour change, or another facial plan is the better next step.",
+    faqs: [
+      {
+        question: "What is chin reduction surgery?",
+        answer:
+          "Chin reduction (reduction genioplasty) reshapes excess bone at the chin to reduce projection, height or width. The goal is a softer, more balanced profile that still matches your lips, nose and midface.",
+      },
+      {
+        question: "Is chin reduction the same as chin fillers or an implant?",
+        answer:
+          "No. Fillers and implants add volume. Chin reduction removes or reshapes bone when the chin is already too prominent. Adding volume cannot fix true skeletal excess.",
+      },
+      {
+        question: "Will there be a visible scar?",
+        answer:
+          "In most plans the incision is placed inside the mouth, so there is no external scar on the chin. Your surgeon will explain if any external approach is needed for your anatomy.",
+      },
+      {
+        question: "How long is recovery after chin reduction?",
+        answer:
+          "Expect swelling and a soft diet for about one to two weeks. Many patients return to desk work in that window. Strenuous exercise waits until follow-up clearance, and the final profile softens over several months.",
+      },
+      {
+        question: "Can chin reduction be combined with other facial procedures?",
+        answer:
+          "Yes, when appropriate — for example with rhinoplasty or jawline contouring — so the whole profile stays balanced. Combination plans are decided case by case after examination and a clear recovery discussion.",
+      },
+      {
+        question: "Does bite or jaw alignment matter?",
+        answer:
+          "Yes. If teeth position or jaw joints contribute to the concern, that is assessed before cosmetic bone work. Treating the chin alone when the bite is the real issue can leave the face unbalanced.",
+      },
+    ],
     relatedServiceHref: "/services/chin-reduction",
     relatedServiceLabel: "Explore chin reduction",
+  },
+  {
+    slug: "buccal-fat-removal-visakhapatnam",
+    title: "Buccal Fat Removal in Visakhapatnam: Slimmer Cheeks, Natural Midface",
+    seoTitle: "Buccal Fat Removal Visakhapatnam | Patient Guide",
+    excerpt:
+      "When buccal fat removal helps in Visakhapatnam, who should avoid it, and how recovery and cheek contour usually unfold.",
+    description:
+      "Buccal fat removal guide for Visakhapatnam. Dr. Sunita Ghanta explains candidacy, cheek slimming, risks of over-reduction and recovery after midface contouring.",
+    category: "Face",
+    weekLabel: "December Week 3",
+    publishedAt: "2026-12-13",
+    updatedAt: "2026-12-13",
+    readTime: "7 min read",
+    author: "Dr. Sunita Ghanta",
+    tags: ["Buccal fat removal", "Cheek contouring", "Facial balance"],
+    keywords: [
+      "buccal fat removal Visakhapatnam",
+      "buccal fat removal Vizag",
+      "cheek reduction surgery Visakhapatnam",
+      "chubby cheeks surgery",
+      "plastic surgeon Visakhapatnam buccal fat",
+      "Dr Sunita Ghanta",
+    ],
+    heroImage: "/images/blog/buccal-fat-removal-guide.jpg",
+    heroAlt:
+      "Illustrative midface portrait for buccal fat removal education — not a real patient result",
+    intro:
+      "Round cheeks can look youthful — until they make the midface feel heavy or undefined in photos. Buccal fat removal in Visakhapatnam is a selective option for patients who want a slightly more sculpted cheek hollow without chasing an extreme “hollow” trend.",
+    sections: [
+      {
+        heading: "What buccal fat removal actually does",
+        paragraphs: [
+          "Buccal fat pads sit deep in the lower cheeks. Removing a measured portion can slim the midface and reveal more cheekbone definition when fullness is truly from those pads — not from skin, muscle bulk or overall facial weight.",
+          "At Dr Sunita Aesthetics, the plan is conservative. Over-removal can look gaunt as you age, so the aim is subtle refinement that still reads as your face, only slightly more contoured.",
+        ],
+        bullets: [
+          "Persistent lower-cheek fullness despite a healthy weight",
+          "A round midface that hides cheekbone shape in photos",
+          "Desire for a softer, more sculpted cheek line",
+          "Realistic goals — refinement, not a hollowed trend look",
+        ],
+      },
+      {
+        heading: "Who is a good candidate in Visakhapatnam?",
+        paragraphs: [
+          "Good candidates are adults with clearly full buccal pads, stable weight and an understanding that results are permanent. Very young patients, people with already thin faces, or those chasing viral “snatched” aesthetics are often better served by waiting or choosing non-surgical options.",
+          "A consult distinguishes buccal fat from jowl heaviness, masseter bulk or simple baby fat that may thin naturally. Treating the wrong layer will not create the cheek line you want.",
+        ],
+      },
+      {
+        heading: "Recovery and what to expect",
+        paragraphs: [
+          "The incision is typically inside the mouth, so there is no external cheek scar. Swelling and mild tightness are common for several days; soft foods and careful oral hygiene keep the area comfortable.",
+          "Most patients return to light routines within a few days to a week. Final contour becomes clearer as swelling settles over weeks to a few months — early mirror checks are not the finished result.",
+        ],
+        bullets: [
+          "Days 1–3: rest, soft diet and swelling control",
+          "Week 1: many resume desk work and light social plans",
+          "Weeks 4–12: cheek contour continues to refine",
+        ],
+      },
+      {
+        heading: "Choosing a surgeon for buccal fat removal in Vizag",
+        paragraphs: [
+          "Ask how much fat they typically remove, how they avoid an over-hollowed look, and whether another option (or no surgery) might suit you better. Restraint is a feature of good midface work, not a lack of skill.",
+          "Dr. Sunita Ghanta is a board-certified plastic, cosmetic and reconstructive surgeon in Visakhapatnam with 17+ years of experience planning facial contour procedures around balance, longevity and a natural result.",
+        ],
+      },
+    ],
+    takeaways: [
+      "Buccal fat removal slims deep cheek fullness when the pads are the true cause.",
+      "Conservative removal protects against a hollow look later in life.",
+      "Incisions are usually inside the mouth with no external cheek scar.",
+      "A Visakhapatnam consult should confirm this is the right layer to treat.",
+    ],
+    closing:
+      "If round cheeks make your midface feel heavy in photos, a private consultation in Visakhapatnam can clarify whether buccal fat removal, another contour option, or simply waiting is the wiser next step.",
+    relatedServiceHref: "/services/buccal-fat-removal",
+    relatedServiceLabel: "Explore buccal fat removal",
+  },
+  {
+    slug: "dermal-fillers-visakhapatnam",
+    title: "Dermal Fillers in Visakhapatnam: Natural Volume Without Looking Overdone",
+    seoTitle: "Dermal Fillers Visakhapatnam | Patient Guide",
+    excerpt:
+      "How dermal fillers are planned in Visakhapatnam — where they help, where they do not, and how to keep results soft and natural.",
+    description:
+      "Dermal fillers guide for Visakhapatnam. Dr. Sunita Ghanta explains candidacy, common treatment areas, safety, longevity and how to avoid an overfilled look.",
+    category: "Injectables",
+    weekLabel: "December Week 3",
+    publishedAt: "2026-12-14",
+    updatedAt: "2026-12-14",
+    readTime: "7 min read",
+    author: "Dr. Sunita Ghanta",
+    tags: ["Dermal fillers", "Facial volume", "Non-surgical"],
+    keywords: [
+      "dermal fillers Visakhapatnam",
+      "facial fillers Vizag",
+      "hyaluronic acid fillers Visakhapatnam",
+      "natural looking fillers",
+      "plastic surgeon Visakhapatnam fillers",
+      "Dr Sunita Ghanta",
+    ],
+    heroImage: "/images/blog/dermal-fillers-visakhapatnam-guide.jpg",
+    heroAlt:
+      "Illustrative portrait for dermal fillers education — not a real patient result",
+    intro:
+      "Dermal fillers can restore soft volume and soften folds — or, when overdone, make a face look stiff and unfamiliar. In Visakhapatnam, the best filler plans start with anatomy and restraint: enough product to refresh, never enough to announce itself.",
+    sections: [
+      {
+        heading: "What dermal fillers can and cannot do",
+        paragraphs: [
+          "Most modern facial fillers use hyaluronic acid to replace lost volume, support folds, or refine areas such as cheeks, lips, chin or under-eye hollows when appropriate. Results are visible soon after treatment, with a short settling period as swelling eases.",
+          "Fillers do not tighten loose skin like surgery, dissolve deep fat pads, or permanently redesign bone structure. A good consult separates volume loss from skin laxity, so you are not sold syringes for a problem that needs a different solution.",
+        ],
+        bullets: [
+          "Softening folds and early volume loss in the midface",
+          "Subtle lip or chin balance when structure is otherwise sound",
+          "Refreshing tired-looking hollows in carefully selected cases",
+          "Not a substitute for a facelift when sagging is the main issue",
+        ],
+      },
+      {
+        heading: "Who is a good candidate in Visakhapatnam?",
+        paragraphs: [
+          "Good candidates are adults with clear, modest goals and realistic expectations about longevity. Active infection in the treatment area, certain medical conditions, or a history of problematic reactions need careful screening first.",
+          "If you already have a heavy filler look from past treatments, dissolving and resetting may be wiser than adding more. The aim at Dr Sunita Aesthetics is a face that looks rested in daylight — not edited for a filter.",
+        ],
+      },
+      {
+        heading: "What a typical visit and recovery look like",
+        paragraphs: [
+          "After assessment and marking, product is placed with a needle or cannula depending on the area. Most visits are outpatient and relatively quick. Mild swelling, redness or bruising can last a few days; makeup is often fine once the skin is closed, as advised.",
+          "Avoid heavy exercise, alcohol and strong heat for a short window after treatment if recommended. Follow-up helps fine-tune once early swelling has settled — especially for first-time patients.",
+        ],
+        bullets: [
+          "Same-day treatment for most filler plans",
+          "A few days of social downtime if bruising appears",
+          "Results settle over one to two weeks",
+          "Longevity varies by product, area and metabolism",
+        ],
+      },
+      {
+        heading: "Choosing filler care in Vizag",
+        paragraphs: [
+          "Ask who is injecting, which product is used, how complications are handled, and whether “less first” is part of the plan. Credentials and an unhurried facial assessment matter more than package deals.",
+          "Dr. Sunita Ghanta is a board-certified plastic, cosmetic and reconstructive surgeon in Visakhapatnam with 17+ years of experience guiding patients through injectable and surgical options with plain-language advice.",
+        ],
+      },
+    ],
+    takeaways: [
+      "Fillers restore soft volume; they do not replace surgery for true laxity.",
+      "Natural results come from anatomy-led placement and conservative dosing.",
+      "Expect short-lived swelling or bruising; final settle takes days to weeks.",
+      "A Visakhapatnam consult should map the right areas — or advise against fillers.",
+    ],
+    closing:
+      "If you want a fresher look without looking “done,” a private consultation in Visakhapatnam can map which areas benefit from filler, which need something else, and how to keep the result quietly natural.",
+    relatedServiceHref: "/services/dermal-fillers",
+    relatedServiceLabel: "Explore dermal fillers",
   },
 ];
 

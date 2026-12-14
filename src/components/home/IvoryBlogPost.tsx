@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import type { BlogPost } from "@/data/blogs";
+import { FaqAccordion } from "./FaqAccordion";
 import { FillImage } from "./FillImage";
 import { IvoryCta, IvoryShell } from "./IvoryShell";
 
@@ -169,6 +170,23 @@ export function IvoryBlogPost({
                   </Link>
                 )}
               </section>
+
+              {post.faqs && post.faqs.length > 0 && (
+                <section className="mt-8 sm:mt-10">
+                  <div className="mb-5 sm:mb-6">
+                    <div className="home-kicker mb-3 font-ui">FAQ</div>
+                    <h2 className="home-display mt-0 mb-0 text-[clamp(24px,4vw,36px)] font-light leading-[1.2] text-black">
+                      Common questions about this procedure.
+                    </h2>
+                  </div>
+                  <FaqAccordion
+                    items={post.faqs.map((faq) => ({
+                      q: faq.question,
+                      a: faq.answer,
+                    }))}
+                  />
+                </section>
+              )}
             </div>
           </div>
         </article>

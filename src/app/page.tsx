@@ -2,7 +2,13 @@ import type { Metadata } from "next";
 import { IvoryHome } from "@/components/home/IvoryHome";
 import { JsonLd } from "@/components/JsonLd";
 import { getGoogleReviews } from "@/lib/reviews.server";
-import { homeFaqJsonLd, pageMetadata, SITE_DESCRIPTION, SITE_TITLE } from "@/lib/seo";
+import {
+  clinicJsonLd,
+  homeFaqJsonLd,
+  pageMetadata,
+  SITE_DESCRIPTION,
+  SITE_TITLE,
+} from "@/lib/seo";
 
 export const metadata: Metadata = {
   ...pageMetadata({
@@ -17,6 +23,7 @@ export default async function Home() {
 
   return (
     <>
+      <JsonLd data={clinicJsonLd()} />
       <JsonLd data={homeFaqJsonLd()} />
       <IvoryHome googleReviews={googleReviews} />
     </>
